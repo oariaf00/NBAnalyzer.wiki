@@ -8,7 +8,7 @@ Creación del repositorio en GitHub y obtención y manipulación de la base de d
 
 # 14/10/2020
 
-Introducción de la tecnología "Electron" de Node para arrancar la aplicación web a modo de aplicación de escritorio (duración: 0:20h)
+Introducción de la tecnología "Electron" de Node para arrancar la aplicación web a modo de aplicación de escritorio. (duración: 0:20h)
 
 # 15/10/2020
 
@@ -16,3 +16,8 @@ Adicción de campos del formulario para buscar jugadores dentro de la interfaz, 
 de jugadores y recomendación (aún sin funcionalidad) y la introducción del apartado de recomendación de jugadores en función de su estilo
 de juego, así como su colocación dentro de la interfaz. Ampliación de la pestaña de "Ayuda" añadiendo los pasos a seguir para usar la 
 aplicación. (duración: 2:25h)
+
+# 16/10/2020
+
+Adaptación de la base de datos en formato CSV y creación del comando de lectura en Cypher de Neo4j para la carga de los datos desde el CSV
+a la base de datos de Neo4j Desktop (duración: 2:00h)
