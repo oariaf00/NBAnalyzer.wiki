@@ -21,3 +21,7 @@ aplicación. (duración: 2:25h)
 
 Adaptación de la base de datos en formato CSV y creación del comando de lectura en Cypher de Neo4j para la carga de los datos desde el CSV
 a la base de datos de Neo4j Desktop (duración: 2:00h)
+
+# 15/11/2020
+
+Finalización de la vista principal, retoques en la redimensión de la ventana en Electronjs y primeros pasos en el backend (duración: 1:30h)
