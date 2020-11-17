@@ -31,3 +31,11 @@ Arreglos en la interfaz para ajustar a los parámetros de los nodos en la base d
 # 15/11/2020
 
 Finalización de la vista principal, retoques en la redimensión de la ventana en Electronjs y primeros pasos en el backend (duración: 1:30h)
+
+# 16/11/2020
+
+Creación de la segunda vista donde se van a mostrar los jugadores según los filtros introducidos por el usuario. Comienzo del backend, conectando el servidor JS a la base de datos creada de forma local en Neo4j Desktop. Creación de la primera query basada en los filtros establecidos por el usuario. (duración: 4:30h)
+
+# 17/11/2020
+
+Finalización de la vista de Players.vue, donde se van a mostrar los jugadores de la búsqueda filtrada. Muestra de los jugadores con sus estadísticas mediante una tabla. (duración: 1:30h)
