@@ -43,3 +43,7 @@ Finalización de la vista de Players.vue, donde se van a mostrar los jugadores d
 # 20/11/2020
 
 Finalización en implementación en el código del algoritmo de recomendación para los jugadores del estilo "3&D" (duración: 2:00h)
+
+# 22/11/2020
+
+Finalización en implementación en el código del algoritmo de recomendación para el resto de los estilos a buscar en los jugadores. Ajustes de la ventana a nivel visual. (duración: 2:30h)
