@@ -47,3 +47,7 @@ Finalización en implementación en el código del algoritmo de recomendación p
 # 22/11/2020
 
 Finalización en implementación en el código del algoritmo de recomendación para el resto de los estilos a buscar en los jugadores. Ajustes de la ventana a nivel visual. (duración: 2:30h)
+
+# 27/11/2020
+
+Perfeccionamiento y ampliación de todos los algoritmos de búsqueda de los estilos de jugadores, incluyendo la búsqueda de un estilo de jugador en concreto dividida por posiciones. Actualización de elementos en la interfaz principal y pruebas del funcionamiento total y correcto de todos los algoritmos de búsqueda. (duración: 6:30h)
