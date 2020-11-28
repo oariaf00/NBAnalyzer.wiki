@@ -38,7 +38,7 @@ Creación de la segunda vista donde se van a mostrar los jugadores según los fi
 
 # 17/11/2020
 
-Finalización de la vista de Players.vue, donde se van a mostrar los jugadores de la búsqueda filtrada. Muestra de los jugadores con sus estadísticas mediante una tabla. Inicio de la interfaz Styles.vue, donde se mostrarám los jugadores en función del estilo escogido por el usuario (duración: 2:00h)
+Finalización de la vista de Players.vue, donde se van a mostrar los jugadores de la búsqueda filtrada. Muestra de los jugadores con sus estadísticas mediante una tabla. Inicio de la interfaz Styles.vue, donde se mostrarán los jugadores en función del estilo escogido por el usuario (duración: 2:00h)
 
 # 20/11/2020
 
